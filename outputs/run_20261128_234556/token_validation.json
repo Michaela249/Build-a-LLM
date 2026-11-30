@@ -1,0 +1,11 @@
+{
+  "encoding": "o200k_base",
+  "corpus_path": "fineweb_corpus.txt",
+  "tokens_path": "fineweb_tokens.txt",
+  "corpus_chars": 22044,
+  "expected_token_count": 4731,
+  "roundtrip_decode_matches_corpus": true,
+  "given_token_count": 4731,
+  "tokens_match_corpus": true,
+  "action": "used the provided token file"
+}
