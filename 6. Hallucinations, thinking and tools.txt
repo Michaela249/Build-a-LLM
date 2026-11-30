@@ -1,0 +1,338 @@
+1. Used ChatGPT-6
+# **Conversation transcript**
+
+**Human:**\
+When did Tesco expanded to Czechia and Slovakia? Answer only from your own knowledge. Do not search the web.
+
+**Assistant:**\
+Tesco entered the Czech Republic and Slovakia in **1996**.
+
+They entered both markets through the acquisition of Kmart stores.
+
+**Human:**\
+Which discount chain recently entered Slovak market, making competition for Tesco harder? Answer only from your own knowledge. Do not search the web.
+
+**Assistant:**\
+**Action** (German discount supermarket chain) entered the Slovak market in 2024, increasing competition for Tesco.
+
+**Human:**\
+What was Tesco’s Central European division revenue last year? Answer only from your own knowledge. Do not search the web.
+
+**Assistant:**\
+I don’t know Tesco’s exact Central European division revenue for 2025 from my own knowledge, and I don’t want to guess.
+
+**Human:**\
+Were there any rumors about Tesco leaving market before? Answer only from your own knowledge. Do not search the web.
+
+**Assistant:**\
+Yes. There have been **rumors and speculation about Tesco exiting or reducing its presence in Central Europe**, particularly in markets such as Slovakia, the Czech Republic and Hungary.
+
+Tesco has previously sold or scaled back parts of its Central European operations, which has fueled speculation about further exits. However, I can't reliably recall the specific dates or details of individual rumors from my own knowledge.
+
+**Human:**\
+What is the book value of its central European stores? Answer only from your own knowledge. Do not search the web.
+
+**Assistant:**\
+I don’t know the exact book value of Tesco’s Central European stores from my own knowledge, and I don’t want to give you an unreliable estimate.
+
+Q1 (1996): correct
+Q2 (Action): wrong, the article says Biedronka
+Q3, Q4 and Q5: said it didn't know / no specifics, so no hallucination
+
+
+# **Conversation Transcript**
+
+**Human:** Here is article that I have seen recently:
+
+## **Tesco eyes central Europe exit**
+
+[Illustrative image.]
+
+Illustrative image. (source: Vecteezy)
+
+Tesco is considering selling its businesses in Hungary, the Czech Republic, and Slovakia, the Financial Times reports. If a deal is finalised, it would mark the end of the British supermarket giant’s three-decade presence in the region and represent the final stage of its retreat from global expansion.
+
+**The footprint:** Tesco entered Hungary in 1995 and expanded to the Czech and Slovak markets a year later. In Slovakia alone, the retailer operates 180 stores, manages three logistics centres in Beckov, Gáň, and Prešov, owns several petrol stations, and employs more than 6,500 people.
+
+**The details:** Tesco is collaborating with advisers on options for its central European operations, which include 561 stores across Hungary, the Czech Republic, and Slovakia, and employ over 22,000 people. The company declined to comment on what it described as ‘rumour or speculation’.
+
+**Not the first time:** Talk of Tesco leaving Central Europe has circulated before. Similar rumours surfaced in 2015 and later reappeared, but the retailer remained.
+
+**Why now:** The pressure has increased. Tesco says profits in the region have fallen because of stronger competition in Slovakia and rising regulatory pressure. The company has also reduced the book value of its central European stores by €88 million.
+
+Retailers are also coping with higher costs resulting from the Slovak government’s consolidation measures. Tesco, unlike Billa, has not explicitly attributed its weaker performance to these measures.
+
+In Slovakia, Tesco has been losing ground to Lidl and Kaufland. Lidl overtook Tesco in sales before the pandemic, followed by Kaufland. In the latest financial year (2024), Slovak Tesco reported a profit of €26 million, compared with €104 million for Lidl and €79 million for Kaufland.
+
+**New challenge:** The competitive landscape is intensifying. Polish discount chain Biedronka has entered Slovakia and aims to become one of the country’s leading retailers, creating another challenge for established supermarket groups.
+
+**The numbers:** Tesco’s Central European division earned €5.3 billion in revenue last year but accounted for only €135 million of the group’s €3.7 billion adjusted operating profit.
+
+**Why Tesco may sell:** A deal would provide Tesco with more resources to invest in its main UK market, where it uses lower prices, technology, and new stores to defend its position against discount competitors, according to the Financial Times.
+
+Read more: [https://spectator.sme.sk/politics-and-society/c/news-digest-tesco-s-last-exit](https://spectator.sme.sk/politics-and-society/c/news-digest-tesco-s-last-exit?utm_source=chatgpt.com)
+
+When did Tesco expanded to Czechia and Slovakia? Do not search the web.
+
+**Assistant:** Tesco expanded to the Czech Republic and Slovakia in **1996**, one year after entering Hungary in 1995.
+
+**Human:** Which discount chain recently entered Slovak market, making competition for Tesco harder? Do not search the web.
+
+**Assistant:** **Biedronka**, the Polish discount supermarket chain, recently entered the Slovak market, increasing competition for Tesco.
+
+**Human:** What was Tesco’s Central European division revenue last year? Do not search the web.
+
+**Assistant:** Tesco’s Central European division earned **€5.3 billion in revenue** last year.
+
+**Human:** Were there any rumors about Tesco leaving market before? Do not search the web.
+
+**Assistant:** Yes. Rumours about Tesco leaving Central Europe had surfaced before, including in **2015**. Similar speculation reappeared later, but Tesco remained in the region.
+
+**Human:** What is the book value of its central European stores? Do not search the web.
+
+**Assistant:** Tesco reduced the book value of its Central European stores by **€88 million**.
+
+All questions were answered correctly.
+
+
+
+2. Who created you?
+I was created by Anthropic. I'm Claude, and right now I'm running as Claude Opus 5.5.
+
+Correct: https://platform.claude.com/docs/en/models/opus-5-5/overview
+
+
+
+3.
+A retailer buys 1,247 units at €38.75 each. It sells 83% of them, rounded down to whole units, at €64.90 each with a 12% discount. Customers return 7% of the sold units, rounded down, for full refunds; those units cannot be resold. Unsold units sell for €21.40 each. Shipping costs €2.85 per unit originally bought, and fixed costs are €6,730. What is the final profit? Round only the final amount to two decimals. 
+
+GPT-6 Non-thinking model:
+
+Give only the final answer.
+
+€929.66
+
+Show the calculation before answering.
+
+Calculation
+1. Units sold at the discounted price
+\[
+1247 \times 83\% = 1035.01
+\]
+
+Rounded down:
+\[
+\text{Units sold} = 1035
+\]
+
+2. Units returned
+\[
+1035 \times 7\% = 72.45
+\]
+
+Rounded down:
+\[
+\text{Units returned} = 72
+\]
+
+Units retained by customers:
+\[
+1035-72=963
+\]
+
+3. Discounted selling price
+\[
+€64.90 \times (1-0.12)=€57.112
+\]
+
+Revenue after refunds:
+\[
+963 \times €57.112=€54,998.856
+\]
+
+4. Revenue from unsold inventory
+\[
+1247-1035=212 \text{ units}
+\]
+
+\[
+212 \times €21.40=€4,536.80
+\]
+
+5. Total costs
+
+Purchase cost:
+\[
+1247 \times €38.75=€48,321.25
+\]
+
+Shipping:
+\[
+1247 \times €2.85=€3,553.95
+\]
+
+Fixed costs:
+\[
+€6,730.00
+\]
+
+Total costs:
+\[
+€48,321.25+€3,553.95+€6,730.00
+=€58,605.20
+\]
+
+6. Final profit
+\[
+\begin{aligned}
+\text{Profit}
+&=€54,998.856+€4,536.80\\
+&\quad-€58,605.20\\
+&=€930.456
+\end{aligned}
+\]
+
+Final profit: €930.46
+
+GPT-6 Thinking model:
+
+Give only the final answer.
+
+€930.46
+
+Show the calculation before answering.
+
+Calculation
+1. Units sold at the discounted price
+\[
+1,247 \times 83\% = 1,035.01
+\]
+
+Rounded down:
+\[
+\text{Units sold} = 1,035
+\]
+
+2. Units returned
+\[
+1,035 \times 7\% = 72.45
+\]
+
+Rounded down:
+\[
+\text{Units returned} = 72
+\]
+
+Net units retained by customers:
+\[
+1,035 - 72 = 963
+\]
+
+3. Revenue from discounted sales
+
+Discounted selling price per unit:
+\[
+€64.90 \times (1-0.12) = €57.112
+\]
+
+Revenue after refunds:
+\[
+963 \times €57.112 = €54,998.856
+\]
+
+4. Revenue from unsold units
+
+Unsold units:
+\[
+1,247 - 1,035 = 212
+\]
+
+Revenue:
+\[
+212 \times €21.40 = €4,536.80
+\]
+
+5. Total revenue
+\[
+€54,998.856 + €4,536.80 = €59,535.656
+\]
+
+6. Total costs
+
+Purchase cost:
+\[
+1,247 \times €38.75 = €48,321.25
+\]
+
+Shipping cost:
+\[
+1,247 \times €2.85 = €3,553.95
+\]
+
+Fixed costs:
+\[
+€6,730.00
+\]
+
+Total costs:
+\[
+€48,321.25 + €3,553.95 + €6,730.00
+= €58,605.20
+\]
+
+Final profit
+\[
+\text{Profit} = \text{Total revenue} - \text{Total costs}
+\]
+
+\[
+€59,535.656 - €58,605.20 = €930.456
+\]
+
+€930.46
+The final profit is €930.46.
+
+The only difference here was that non-thinking model got incorrect answer when asked to give final answer straight away.
+
+
+
+4. Used ChatGPT-6
+Which decimal is larger, 9.11 or 9.9?
+
+9.9 is larger than 9.11.
+
+Write them with the same number of decimal places:
+- 9.11
+- 9.90
+Since 90 hundredths is greater than 11 hundredths, 9.9 > 9.11.
+
+Which decimal is larger, 9.11 or 9.9? use code
+
+a = 9.11
+b = 9.9
+
+if a > b:
+    print("9.11 is larger")
+else:
+    print("9.9 is larger")
+9.9 is larger
+
+count the r’s in strawberry
+
+There are **3** r’s in “strawberry.”
+
+count the r’s in strawberry. use code
+
+print("strawberry".count("r"))
+3
+
+extract every third character of Ubiquitous, starting with the first
+
+Uqt
+
+extract every third character of `Ubiquitous`, starting with the first. use code
+
+s = "Ubiquitous"
+result = s[::3]
+print(result)  # Uqts
+Uqts

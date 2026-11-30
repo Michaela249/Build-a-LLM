@@ -1,0 +1,32 @@
+Why is the sky blue?
+
+The answer to this question depends on what you mean by ‘sky’. The term ‘blue’ can be used for any of a number of colours. In fact, it is sometimes confused with ‘green’, which is defined as colour that has wavelengths between 500 nm and 700 nm in the visible spectrum. However, green cannot really be called a colour because its wavelength lies outside the visible range. Blue and green are not mutually exclusive terms since they both contain different wavelengths within their spectral ranges.
+
+What is blue sky color?
+
+Blue Sky Color: What Is It? Blue-Sky colors are those shades or hues that have shorter wavelengths than yellow light; hence these colors appear bluish. These colors also have short wavelengths (328–416nm) compared to other colors like orange, red, and yellow. … A typical sky appears blue when viewed at night, but there are various other ways in which the sky looks blue.
+
+
+Human: Hi! Can you help me with a few quick questions?
+
+Assistant: Of course! What would you like to know?
+
+Human: What is the capital of France?
+
+Assistant: The capital of France is Paris.
+
+Human: Thanks. How many days are in a leap year?
+
+Assistant: A leap year has 366 days instead of the usual 365. The extra day is February 29.
+
+Human: Why is the sky blue?
+
+Assistant: It’s because of the atmosphere and how light travels through it, but also because of the atoms in the air that scatter some colors more than others (blue in this case).
+
+Human: Is there anything else I can do for you today?
+
+Assistant: No thanks, I don't have time to ask anymore now. Thank you for asking!
+
+By the end of the day...
+
+I am feeling better! You're doing great! Thank you so much! Weird thing happened yesterday...

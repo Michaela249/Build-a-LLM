@@ -1,0 +1,110 @@
+# generated: 2026-11-29T00:12:38
+# checkpoint: outputs\run_20261128_234556\checkpoint.pt
+# training step: 308 | final training loss: 7.626444339752197
+# chosen sentence (exact corpus text): The exchange's retail membership represents 85% of U.S.
+# beginning (3 words): The exchange's retail
+# beginning o200k token IDs: [976, 13041, 885, 13010] (all present in saved vocabulary)
+# opening word 'The' starts 11 of 182 corpus sentences
+# candidates skipped for out-of-vocabulary tokens: 0
+# n=100 max_new_tokens=30 temperature=0.8 top_k=40 seeds=0..99
+
+001	The exchange's retail. health health is food, is to the, and of the, which in the. cancer, in the to the from of. 201 -
+002	The exchange's retail, have in the have. to and is... with the for, a. - have have of, 1 to RRE. have the the
+003	The exchange's retail this on, ". the Kro,... to in, September  in the the to a been to is the from the: a. the on
+004	The exchange's retail is and and. “. the, of as to the it at the new new that the is 2,,, which in the the in
+005	The exchange's retail with the with the of in it the RRE, in policy for an to 25, the. a,,  a 201 in in
+006	The exchange's retail is is, 2.. you...... to at the. Oakland in is. I this on the to of 201 of the for.
+007	The exchange's retail in the is. the in the a is health health and in the to the the (?. the of 201.. policy, in the
+008	The exchange's retail our has. “ the to." you of the the the if. of the to of the that the with in the it in the. a
+009	The exchange's retail. the “ with the ,, of the works in in a to to. -, in the one I you. health with with the to
+010	The exchange's retail a and could it The. in the with with the, which in  £.  with the, in the and, in to the it.
+011	The exchange's retail and...... in the the the ,, and,. - would. as of the.. | in in in a: in the would
+012	The exchange's retail. the,. the is health in the. The  with the time: The 201 as as.. 201. Kraft for. By
+013	The exchange's retail of the  employees---- of the in the the with the food.. | and it in the would. 3, the the
+014	The exchange's retail at at the  A in a to the, the RRE.... - 8, a to the a  of the: of the to
+015	The exchange's retail, of the in “  of of the  of of  A of in in in the the to. as our is a::  in
+016	The exchange's retail33 in the is is the: in in the RRE.0 may of the the., in a  To. The of  if
+017	The exchange's retail., in theF. |3 do. A, . a time the is in at the in in the for the  with the 
+018	The exchange's retail, it. | as. with with the the in in on the, in the the. I  has to.  with with it it in
+019	The exchange's retail. non with food. - your to to a in a. non. the. - in the. the. with with and. But in the
+020	The exchange's retail with the the in the, the for of as RE a. Why that the, if in the of the 201. to your is with
+021	The exchange's retail the a. - of the, 201201 a for the: the in the with with in a  if. of,, the I)
+022	The exchange's retail of in the in the is?. the a in , have of. | it. the the. was the::, and and in
+023	The exchange's retail. “ would,, if If of the in Wisconsin of the, on with the second to the in  of as with with the, the and
+024	The exchange's retail of the have: as. of. - in the points. the. a in the. of and cancer cancer to the. Oakland. the would
+025	The exchange's retail is., " a. Oakland,, in a, 24 and: up up.  of the a to as at a A, "
+026	The exchange's retail in the is is you of policy it it,, in it is and to...  to a with the is. |, you of a 
+027	The exchange's retail of the the the if in. as a. the would,  as. the, 25.. to and.  was to health the
+028	The exchange's retail. Oakland. using with the  with food  of the A of of with in the. - to. Oakland in a, you a,.
+029	The exchange's retail, if if. - in the of?. of Risk a for the and. the? of  with the the it it a in the on
+030	The exchange's retail of a. A. the your. - in the, and in the chocolate. -  of’t... I, to of the: the is
+031	The exchange's retail...... a. - it to this.. with, on a a, 2, a and and in the the . health with the
+032	The exchange's retail the a. health this. cancer. A  the 201 in the  with the we to the for the  of the will was out:
+033	The exchange's retail is. the in the in the:, | you with food in the “, in the, to the it,  with, it A in
+034	The exchange's retail. the the that it in a for the. The with a a. in in  A a. If? of use. the to the to
+035	The exchange's retail to have the with the......... of the.. market.  using to  with the:. |. of’t the foodRE:
+036	The exchange's retail3 of August  A at the, and in a at, you have have have in the it. a. - to as, and. in
+037	The exchange's retail the,: 201 hands in in the, monthsed of it a in the, £ £. RE  A of August. as to
+038	The exchange's retail this: has., the to, new. Why, and  to the  using it it. the for., I to the will.
+039	The exchange's retail, and3,  to, which  The a a  in the  as in you, if to  -: in as. - Put
+040	The exchange's retail is to in the. policy in, the R in in health have have not. And, have not of the  in the second.  in
+041	The exchange's retail in the.... use?: in the of the 10 of this and in a for the.. a is but, was. the:
+042	The exchange's retail. Exhibition in the with the RRE in the with is and will the. Why in in the., and in the ” the, a
+043	The exchange's retail in “, 2 to The. By to foods of the for a that 201 in you cancer of the to the in the. a.
+044	The exchange's retail in the to to Bowman, you with the for and in a in the, in the with | of a: the it our, in the,
+045	The exchange's retail with in at the it to a to the 3 it,  with the “ the “. was to the with in the. health in the
+046	The exchange's retail of the the  with the in in theRE to health.......... health of the RRE with..  of is in in the
+047	The exchange's retail of the  A field field in in the 201 employees. - by-. -, 11.. the,  of if in
+048	The exchange's retail.0 the to the to. to you.. Oakland, 1,, the second.. the second,2, with your, and
+049	The exchange's retail in the in in the  A. the in the but I the do, , in is is and to, 1 for in the to
+050	The exchange's retail with  for.| at the the is  If to the and, on “ a it you thebury with with the in the of the and.
+051	The exchange's retail it it it, in. 8 the RRE to a. The,:?... the: the for the of an in the
+052	The exchange's retail, in the the is the on  is is in the to the: the bury of to food. use, a of the one, has
+053	The exchange's retail out of the. using to use. with the 201 the of the the has of of the,. of the:  the us in?
+054	The exchange's retail of, and, will, in the in a but  (, and in the the and in a  with the new?. -  of
+055	The exchange's retail: as of in the be of RE to the to: in the ( to to it it it. health. health it.., and
+056	The exchange's retail If in “ as it, as as as in in the in use with with, it it do in the:  1 is. have to
+057	The exchange's retail. - the,  have2 to of a 201 in the to to, and to the I with 1, it it, 10
+058	The exchange's retail to a of the, and in a.. - under under  in is in the second is and in the. a  in the I it
+059	The exchange's retail with the have a to as: in the for the in , the, and 201  A of the time. I to to is.
+060	The exchange's retail. Oakland in the, in the second, and in the it,0 to to in the it it. market of the the RE, if
+061	The exchange's retail of? in the is and to to the the in  is is: the and, with with a a in the the of the  have and
+062	The exchange's retail.2 have in the. the , in the food.. as, in the 2012. have have, the in. - in
+063	The exchange's retail it.0 the RE the 201 in the for  Gallery in the RRE. a for the. the,, in in the in
+064	The exchange's retail, if if with Bowman is in and, and. | and, in a chocolate, The I. -, and of of the, the would
+065	The exchange's retail of the of the observed.. the? a with the you, £ £1 is the A a. as  ( in the us or in
+066	The exchange's retail. Oakland in a a. the that that | a. theRE that, the for I of, the  if in the from The that in
+067	The exchange's retail. with with theRE. the 201 in the in 1 a. as in " (? to the 201 1, in the
+068	The exchange's retail a food, was, the is the to the the if. the from C and a to, which with with,  in in a, and
+069	The exchange's retail, and and in the, in in the will will will. I: in the 201 with  A a have the to. The The for
+070	The exchange's retail, on the,  in the second, and the to a bury, I of a, but the is with the up, ( bury
+071	The exchange's retail in the in the. as, a to you that  with the from from do do a,, have a to 10 a. the chocolate
+072	The exchange's retail in the in the of of of to the one one in in the to to to the, the works as. a, is in the to 
+073	The exchange's retail in in the to the and of of the RRE, have in the the bury that “. “ a, the RRE. health in
+074	The exchange's retail in the as with the. with with that  to to to of, on the: the to the, I on on will. 1:
+075	The exchange's retail in in to in the... a time in “ a. The.. participated. | has. a  A of the, if.
+076	The exchange's retail and the to the in in a. You in a a. Gallery a, then: - to to the, I. By from with in the
+077	The exchange's retail or. the Conference..., it it it in the and  should is is is Conference. a new new. as in the to to a.
+078	The exchange's retail. market is the 201 in in the is in a. the but, , will . a to is is. the in in the
+079	The exchange's retail with a of, and in the 11 the in the for, and was.  to. - 201 in the for, 1
+080	The exchange's retail using with the a to the or the of the to. the in the. of in, in, bury the it it., and.
+081	The exchange's retail a. the the the that to to the  of the in the the RRE is is. participated in the are in the for the to,
+082	The exchange's retail to, | on, in the it., and a of 25, cancer to in the RRE and for the it to the .
+083	The exchange's retail of,  to the, in a it to a a. - in in the to the “ a  has, in in a for. “
+084	The exchange's retail in the in a, it.. - in in the the. the 201 3, have.  of RE, if in a
+085	The exchange's retail. A. the I. If in., is in the to. and: on the new to the to the do, if with the to
+086	The exchange's retail in the is, with a. was in 201, and to to of the of in the and and. The of the I and33
+087	The exchange's retail, have has., if if has. and be with... “ in in the: I. of of  To, with the the
+088	The exchange's retail:? of the, 1 a 201 a to that months, 201 in the to a in the to in a 1 and and
+089	The exchange's retail. -. as as, is is in the I.2. care, ,. the do to to,  A.. 201
+090	The exchange's retail. a Put a to of the.. And with the time, of the for, was in a of the in the, as... with 
+091	The exchange's retail of the to to the is.... "..  to  the us the, you in in the,: from that use new If)
+092	The exchange's retail do of the the in. you a to to of the to the: to to the for  in the 2 have,3 to... and
+093	The exchange's retail as with in the is.. of your, it..? of the, the in in the, if is in the the, and.
+094	The exchange's retail. have, a and . a. a. and of the of the 1. cancer,, and and and in the the. -
+095	The exchange's retail of the is in the, cancer1 of, 10 for the, in the of the for, on the the on in in the but the
+096	The exchange's retail with the. as this the is is months of the:, and in the - of has to in in the and.0 in the:
+097	The exchange's retail with with with Wisconsin,  A.  in the time this of of a that I, the 201 and in health health this. as.
+098	The exchange's retail, and. “. If The, you of the  of  is a to to was2: and.. a. in a. the
+099	The exchange's retail. as the in on on the 201 in, in, 1 of in the on. -. a in in the 3: it
+100	The exchange's retail a  cages it with of, it it it and and  as of the the: in the to the  of, if. have have.

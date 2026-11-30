@@ -1,0 +1,107 @@
+# generated: 2026-11-29T00:00:10
+# checkpoint: outputs\run_20261128_234556\checkpoint.pt
+# training step: 308 | final training loss: 7.626444339752197
+# prompt: 'The sky is' | tokens fed to the model: 'The is'
+# out-of-vocabulary prompt tokens: [' sky']
+# n=100 max_new_tokens=30 temperature=0.8 top_k=40 seeds=0..99
+
+001	The sky is is health.25. using using, in with. of the, which in the. cancer, in the to the use to.  - -
+002	The sky is, a A to have cancer to the is: not, ( to a. - Week of the, 201 to RRE. have the,
+003	The sky is is is is is a,3,... to in,erson. |. - to a, to is the from the:: the  with
+004	The sky is is. Why. “RE. a of as25 for the and of the  The the in the would health,, which in the, in
+005	The sky is on. with the employees in it the RRE, in policy for an to the to the RRE a, in the a 201 in in
+006	The sky is is finished,  of . But...... a to the the for in the. I: on the to a If  of 201 in
+007	The sky is in that A has has it it a for. The of the  to the the ( to at the of 201 with the to, in the
+008	The sky is is has. “ the to. health you of the the the if. of the to of the in the with in the in in the. -
+009	The sky is. the and and and to,, of. the in in a to the for, in in the one of of 201 with with  to
+010	The sky is a. using it. a in the with with the, the. 201. -  Gallery of the to the, has to the it.
+011	The sky is and, and in the the the been,, and,. of 11, you it..: on in in and: months. would
+012	The sky is at the . " is. in the. The. Bowman, and: The in the to to to. cancer with the one10..
+013	The sky is of the. health. Kraft with in of of in the the with the food the. the the. the is.. 201 201 in
+014	The sky is at at the2. in a. -, the RRE.... Oakland of the works a. And a  of the: of the to
+015	The sky is is of the in the  the in the  of of sales sales of in in in the the to. as. The a::  in
+016	The sky is the a in the is the the: in in the RRE.0 may of the the.25 in a  To. The of, if
+017	The sky is and, in the in the 3.. not. . for the the is is at the in in the. of  of the?
+018	The sky is a it. But as. with the is the in in on the  To of the. The the has to. the with the. with the
+019	The sky is is in the food. - your have to a of the. the new would" in in the. the. with with and. But in the
+020	The sky is with with the in the, the the of of RE a. Why the C, 201 with of the my in use to to is with
+021	The sky is the a exchange, 10, 201 not of the I I. in the with with in a  to a of,, the, is
+022	The sky is: in the in the is?. with a in , have of. The it. the the. was:::, and and in
+023	The sky is is “ a,, if If of  in Wisconsin of the, on with to the to the in  of as with with the, the and
+024	The sky is new, have: as as of it it. of the and is a, in in in in and cancer cancer to the. |.. (
+025	The sky is is with, " a. Oakland, I,  To of the and: “, and bury Bowman a to the the, which the R
+026	The sky is in the is is you that, and it,, in it is and to...  cans. with which is. |, you of a 
+027	The sky is is of a. the in. as a. the would in the 10,, 25.. to the works  in the it we
+028	The sky is to at the and with the  with food  of the a. of with in the. - to. Oakland in a, you two,.
+029	The sky is is health our. in the and of?. of the a for they they. a in the. with the with , in the to have
+030	The sky is of a. of the the your. - in the, the in the do, if in the and... they, to the  To to a
+031	The sky is is in a. - it to R A. with, on months a, The of  A and do A the the . health with the
+032	The sky is the a A the in “1 this,  A 201 the, if of the in the in the RRE but with. was,:
+033	The sky is is. the in the in the have have have you with food in the “, you at the to the it,  (, it A my
+034	The sky is. a, if it in a, the the from with a a. of the  A in the for? of use and and to a to
+035	The sky is is have the the in in the is a... with the  using to Conference with the:. |. of’t, foodRE:
+036	The sky is, of of  A the?, and in the second, you.  have have not it... a to as, and. in
+037	The sky is the. the 201 hands in the the....... of it in in the, 1.2. the the, on  as to
+038	The sky is this:, , the,,,0  with and and to the and this it it. market to the to the  our in the
+039	The sky is, and’s and to to, cancer. The a a 201.. as in you, if to  with health in the. - Put
+040	The sky is is to in the. -2, the R in in the, on  ( to, the for of the 25 of in the 85
+041	The sky is in the in in the?? cancer of of the. the  Gallery and in a for the.. it with with, was. the:
+042	The sky is., in the, and in a in, with is and..., in in the new, and in the   , have
+043	The sky is in a exchange,: to The. By to the would in the for theF food in in in the new to the in the us, in
+044	The sky is:: to to in the. the and a of in a to  at health. with theF a: the it our, the for,
+045	The sky is “ in at the it to a to the 3 it it it with the?? our. was to the with in the as as, in
+046	The sky is of the second in in the in in the  we you.......... health of 1 to a..  of is a in the
+047	The sky is is in of  in the from is.201. using. - and-.|, 11." in the  of the in
+048	The sky is and to the to the to. I... Oakland, and and in the new with 1.25 of 201 for."-
+049	The sky is a." in the  A. And in the. I the do -  A with is to, to,  using for in in the
+050	The sky is is a for, if in the new  If If in the, you not a it you thebury, and in in the it Philadelphia and.
+051	The sky is is the in the in. 8 the RRE to a. of observed:?... the. a for the of health in the
+052	The sky is the in the the in the, the is is the of the that the exchange. with the to food, and in a of the one, and
+053	The sky is, and it. using to use. with with with. Why this this this. A. of,. of the: 201 in in?
+054	The sky is of, and, in the for the in a but but but and and in in the and in a  with the new?. of the of
+055	The sky is::. using using to the RE to the to: in a. - in the in the. health. health it. -, and
+056	The sky is is is you of the" as as as in in the in use with with the it a to to to:  1 is. have have
+057	The sky is and for the, 10 we to of of 1? the to the, and to the I the 1, it it, 10
+058	The sky is is a of the, and in a.. of the, 1 is. the second is and in the it it. |10bury out
+059	The sky is, the  for? as? in the for the in , if if a RE  A of  A A the information, is.
+060	The sky is. a of the,  of the, and in the it,0 to to in the it it1 was of the the  of, if
+061	The sky is is? in the is and and with with. in 3 of burn:, is in a a in the the of the  have and
+062	The sky is and: - in the chocolate, and to. 201 and  of  in the  of the 1 with with the product. - in
+063	The sky is .0 the |RE the time to. of the  Gallery in the RRE in a for: a,, if in the is in
+064	The sky is, if to the in is in , market. | and, in a a, I I. -, and was of the, the is
+065	The sky is Conference in of the the the. the? a chocolate. “,, if, from the the in the:  ( in the us or in
+066	The sky is in a in the a. the that that that a. to the that, the for  of, the , in the from the in in
+067	The sky is. with with the A the the the you. using in 1, in  in " (?, the  A 1, of the
+068	The sky is a in the it it. it the to to the would a in in in the in a, the time is in the in in a, and
+069	The sky is, and and in the, in in the will will your and in what in a in a with the is a chocolate the to. not, for
+070	The sky is is. the,  in the second in in the to a 1, I of the, do with is food, and and, bury
+071	The sky is in the has the. as, a to you that  with with or  A ( a,, have have have was. a. the chocolate
+072	The sky is in the. - in a for to If if in in in the to to to the in the, as. a, is in the to 
+073	The sky is in in the to the said of  withF College. - in C. the is that the. “ is the the RRE. health in
+074	The sky is in with with with the. with the. Oakland the observed to of, on the in the,0, I in theFF 1:
+075	The sky is in in to in the.. A a 201201 in the up.. participated. | has. a  A of the, a.
+076	The sky is and. a, in in a. You in a a. Gallery. the new: in the to in the I to, and with in the
+077	The sky is the. the points..., it it it it have have that your is is is Conference. in the: in in in the your to a.
+078	The sky is.. a to to the or in the  in a to the 11, will 201 in the is the. the in in in
+079	The sky is is a of, and in the 8 not not in the for, and was.  to. -  of a to,, ?
+080	The sky is is with the a to the do the of, and. the in the to of in, in, bury for, the , and.
+081	The sky is and. the the the that to to the  of the in the to the in the is. The The to the in the for the to,
+082	The sky is to,0 the, in in in the new new. of . have cancer to in the RRE and of the it to the .
+083	The sky is is, on on ", in a it to a a, in in the RRE, if.  A A. in a from. of
+084	The sky is in the that the, it., which. not time of 201 201 3, have.  of RE, of the.
+085	The sky is.. If the in the with the., is in food to. the: on the new one, which with the, and could of the
+086	The sky is in the is, with a are was in a., I, in the, on in the and and. with with with I and3:
+087	The sky is, the of the, if if201. and and with. You in the second to the for of the of the  To in a chocolate in
+088	The sky is:. a , 1 a in in a to, and, 201 in the run. market to the? of 1 and and
+089	The sky is food - with. as with the in in of the.2.0,3, (  was to Bowman,  A of the 201
+090	The sky is is a. Oakland to of the.. And with the U, of  for,   A of the in the? of... with 
+091	The sky is of the to2, is. the is is is in the 1. the,  in in the it: as that -  If)
+092	The sky is, as, but in. Kraft a to to of,, in the to the that is  in the 2 have, has to... and
+093	The sky is and with the. And.. of your, it.. - in the, the in in the, it is in the for, and.
+094	The sky is. have out. and:. a. a. and of the of the would to the time the, and and and in the the. The
+095	The sky is and to out in in, which the of of my10 do, in in the of the for, on the the the it, the but the
+096	The sky is with with. as this the is a,  A  with and in the 25 the, in in the, and. have have, in
+097	The sky is is with with the for the as.2 in the time this of of the on on, the for, and in I. cancer. cancer.
+098	The sky is,, the is. that The with the RRE  of the is a to to in Rob: and.. a. in a..
+099	The sky is the as, in on on the  have in, in, 1 of of, on. - some to the to the 3: it
+100	The sky is a to the it it value, it it it and and in a of the. - in the use, was and. with The. as The
